@@ -1,0 +1,403 @@
+
+html{
+    box-sizing: border-box;
+    font-size: 62.5%; /*1REM es 10 px*/
+}
+*, *:before, *:after{
+    box-sizing: inherit;
+}
+body{
+    font-family: "Raleway", sans-serif;
+    font-size: 1.6rem;
+    line-height: 2;
+    background-color: #ffffff;
+}
+.barra-serch-grid{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 4rem;
+    background-color: #074446;
+    color: #fff;
+    margin-bottom: 10px;
+    position: center;
+    border-radius: 1rem;
+}   
+.form-buscar{
+    display: flex;
+    padding: 1rem;
+    margin-bottom: 10px;
+    color : #000;
+    background-color: #223d4d;
+    border-radius: 1rem;
+    position: relative;
+}
+.cotenedor-info-principal{
+    background-image: linear-gradient(to right, transparent 50%, #223d4d 50%, #060c0f 100%), url(../img/inmhg.jpg);
+    background-position: right center;
+    padding: 10rem 0;
+    background-repeat: no-repeat;
+    background-size: 100%, 120rem;
+    margin-top: 5rem;
+}
+.titulo-seccion{
+    font-size: 4rem;
+    font-family: "Playfair Display", serif;
+    margin: 0 0 5rem 0;
+    color: #1d1c1c;
+}
+.cntttt{    
+    display: flex;
+    justify-content: end;
+}
+.informacion-principal{
+    flex-basis: 50%;
+    padding-left: 8rem;
+    color: #fff;
+}
+/**Globales*/
+h1{
+    font-size: 5rem;
+}
+h2{
+    font-size: 4rem;
+}
+h3{
+    font-size: 3rem;
+}
+h1, h2, h3{
+    font-family: "Playfair Display", serif;
+    margin: 0 0 5rem 0;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+}
+img{
+    max-width: 100%; /*la imagen toma el tamano del contenedor  conten 300 imagen 600 */
+    display: block;
+}
+.btn{
+    background: #1808a7;
+    display: block;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    transition: background .3s ease-out;
+    border: none;
+    text-align: center;
+}
+.btn:hover{
+    background: #38058a;
+    cursor: pointer;
+}
+
+/*Utilidades*/
+.text-center{
+    text-align: center;
+}
+.max-width{
+    max-width: 30rem;
+}
+
+
+/*Header y navegacion*/
+.nombre-sitio{
+    margin-top: 5rem;
+    text-align: center;
+}
+.contenedor-navegacion{
+    border-top: 1px dashed #e1e1e1;
+}
+.nav-principal{
+    
+    padding: 2rem 0;
+    display: flex;
+    flex-direction:row; /*cuatro posibles valores*/
+    /*en direccion row justify-content es para alinear horizontalmente y align-items es vertical*/
+    justify-content: space-between; /*tiene varios valores*/
+    align-items: center; /*tiene varios valores*/
+}
+
+/*hero*/
+.hero{
+    background-image: url(../img/inmhg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 55rem;
+}
+
+h1{
+    color: #000;
+}
+h1 span{
+    color: #ff0000;
+}
+
+/*Listado de categorias*/
+.categorias{
+    padding-top: 5rem;
+}
+.categorias h2{
+    text-align: center;
+}
+.categoria a{
+    text-align: center;
+    display: block;
+    padding: 2rem;
+    font-size: 2rem;
+}
+.categoria a:hover{
+    background-color: #153b52;
+    color: #fff;
+    border-bottom-right-radius: 1rem;
+}
+
+.listado-categorias{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /*para crear columnas*/
+    /*para crear filas
+    grid-template-rows: ;  */
+    gap: 2rem;
+}
+
+/*Bloque nosotros*/
+.sobre-nosotros{
+    background-image: linear-gradient(to right, transparent 50%, #223d4d 50%, #060c0f 100%), url(../img/inmhg.jpg);
+    background-position: left center;
+    padding: 10rem 0;
+    background-repeat: no-repeat;
+    background-size: 100%, 120rem;
+    margin-top: 5rem;
+}
+.sobre-nosotros-grid{
+    /*display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 8rem;*/
+    display: flex;
+    justify-content: end;
+}
+.texto-nosotros{
+    /*grid-column: 2 / 3;*/ 
+    flex-basis: 50%;
+    padding-left: 8rem;
+    color: #fff;
+}
+
+
+
+/*Contenido principal, listado de productos*/
+.contenido-principal{
+    padding-top: 5rem;
+}
+.listado-productos{ /*Para el grid, acomodar las imagenes*/
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2rem;
+}
+.producto:nth-child(1){
+    grid-column: 1 / 7;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+}
+.producto:nth-child(1) img{
+    height: 43rem;
+    width: 100%;
+    object-fit: cover;
+}
+.producto:nth-child(2){
+    grid-column: 1 / 4;
+}
+.producto:nth-child(2) img,
+.producto:nth-child(3) img{
+    height: 30rem;
+    width: 100%;
+    object-fit: cover;
+}
+.producto:nth-child(3){
+    grid-column: 4 / 7;
+}
+.producto:nth-child(4){
+    grid-column: 1 / 3;
+}
+.producto:nth-child(5){
+    grid-column: 3 / 5;
+}
+.producto:nth-child(6){
+    grid-column: 5 / 7;
+}
+
+.producto{
+    background: #42403f;
+}
+.texto-producto{
+    text-align: center;
+    color: #fff;
+    padding: 2rem;
+}
+.texto-producto h3{
+    margin: 0;
+}
+.texto-producto p{
+    margin: 0 0 .5rem 0;
+}
+.texto-producto .precio{
+    font-size: 2.8rem;
+    font-weight: 900;
+}
+/* Se creo una clase btn 
+.texto-producto a{
+    background: #8cbc00;
+    display: block;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    transition: background .3s ease-out;
+}
+.texto-producto a:hover{
+    background: #769c02;
+}
+    */
+
+
+/*Footer*/
+.site-footer{
+    border-top: 1px solid #e1e1e1;
+    margin-top: 5rem;
+    padding-top: 5rem;
+}
+.grid-footer{
+    /*display: flex;
+    column-gap: 2rem;*/
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 2rem;
+}
+/*.grid-footer div{
+    flex: 1;
+}*/
+.footer-navegacion{
+    text-align: center;
+}
+.f-titulo{
+    margin-bottom: 0;
+}
+
+.footer-nav{
+    display: flex;
+    flex-direction: column;
+  
+}
+
+.footer-copyrigh{
+    color: rgb(99, 16, 233);
+    text-align: center;
+    padding: 2rem;
+    position: center;
+    width: 100%;
+    bottom: 10;
+    font-size: 4rem;
+    border-top: 1px solid #e1e1e1;
+    font-family: sans-serif;
+}
+
+
+/*NOSTOTROS*/
+.contenido-nosotros{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    /*grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));*/
+    column-gap: 4rem;
+}
+.informacion-nosotros{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/*BLOG*/
+.contenedor-blog{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 4rem;
+}
+.entrada{
+    border-bottom: 2px solid #e1e1e1;
+    padding-bottom: 4rem;
+    margin-bottom: 2rem;
+}
+.entrada:last-of-type{
+    border: none;
+}
+.entrada-meta{
+    display: flex;
+    justify-content: space-between;
+}
+.entrada-meta p{
+    font-weight: 700;
+}
+.entrada-meta span{
+    color: #161b1f;
+}
+
+.contenido-entrada-blog{
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+/*Galeria*/
+.galeria{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+.galeria img{
+    height: 40rem;
+    width: 40rem;
+    object-fit: cover;
+}
+
+
+
+/*Formulario*/
+.formulario{
+    max-width: 60rem;
+    margin: 0 auto;
+}
+.formulario fieldset{
+    border: 1px solid black;
+    margin-bottom: 2rem;
+}
+.formulario legend{
+    background: #142027;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold 900; 
+    padding: 1rem;
+    margin-bottom: 4rem;
+}
+.campo{
+    display: flex;
+    margin-bottom: 2rem;
+}
+.campo label{
+    flex-basis: 10rem;
+}
+.campo input:not([type="radio"]),
+.campo textarea,
+.campo select{
+    flex: 1;
+    border: 1px solid #e1e1e1 ;
+    padding: 1rem;
+}
