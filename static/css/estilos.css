@@ -12,25 +12,73 @@ body{
     line-height: 2;
     background-color: #ffffff;
 }
-.barra-serch-grid{
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    column-gap: 4rem;
-    background-color: #074446;
-    color: #fff;
-    margin-bottom: 10px;
-    position: center;
-    border-radius: 1rem;
-}   
-.form-buscar{
-    display: flex;
-    padding: 1rem;
-    margin-bottom: 10px;
-    color : #000;
-    background-color: #223d4d;
-    border-radius: 1rem;
-    position: relative;
+
+.sub-1{
+    text-align: center;
+    font-size: 3rem;
+    font-family: "Playfair Display", serif;
+    margin-top: 1px;
+    color: #1d1c1c;
 }
+.h2-cont{
+    text-align: center;
+    font-size: 2.5rem;
+    font-family: "Playfair Display", serif;
+    margin-top: 1px;
+    color: #1d1c1c;
+}
+
+/* Contenedor de búsqueda centrado */
+
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+
+/* Barra de búsqueda */
+.search-bar {
+  width: 500px;
+  padding: 12px 20px;
+  border: 1px solid #dcdcdc;
+  border-radius: 24px;
+  font-size: 16px;
+  outline: none;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+
+/* Efecto al enfocar */
+.search-bar:focus {
+  border-color: #4285f4; /* azul Google */
+  box-shadow: 0 0 5px rgba(66, 133, 244, 0.5);
+}
+
+/* Botón de búsqueda */
+.search-btn {
+  margin-left: -50px; /* se superpone al borde derecho */
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #5f6368;
+  transition: color 0.3s ease;
+}
+
+/* Hover en el botón */
+.search-btn:hover {
+  color: #4285f4;
+}
+
+.contenido-hero{
+    text-align: center;
+    color: #fff;
+    padding-top: 1px;
+    font-size: 6rem;
+}
+
 .cotenedor-info-principal{
     background-image: linear-gradient(to right, transparent 50%, #223d4d 50%, #060c0f 100%), url(../img/inmhg.jpg);
     background-position: right center;
@@ -302,7 +350,7 @@ h1 span{
     position: center;
     width: 100%;
     bottom: 10;
-    font-size: 4rem;
+    font-size: 2rem;
     border-top: 1px solid #e1e1e1;
     font-family: sans-serif;
 }
@@ -401,3 +449,101 @@ h1 span{
     border: 1px solid #e1e1e1 ;
     padding: 1rem;
 }
+.campo input[type="radio"]{
+    margin-right: 1rem;
+}
+.campo textarea{
+    height: 20rem;
+}   
+/*Estilos para el boton enviar*/
+.formulario input[type="submit"]{
+    width: 100%;
+    background: #1808a7;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    border: none;
+    transition: background .3s ease-out;
+}
+.formulario input[type="submit"]:hover{
+    background: #38058a;
+    cursor: pointer;
+}
+/*Estilos para la pagina de login y registro*/
+.contenedor-formularios{
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 5rem 0;
+}
+.formulario-usuario{
+    border: 1px solid #e1e1e1;
+    padding: 3rem;
+}
+.formulario-usuario h2{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.formulario-usuario .campo{
+    flex-direction: column;
+    align-items: flex-start;
+}
+.formulario-usuario .campo label{
+    margin-bottom: 1rem;
+}
+.formulario-usuario .campo input{
+    width: 100%;
+}
+.formulario-usuario input[type="submit"]{
+    margin-top: 2rem;
+}
+.nav-link{
+    margin-left: 2rem;
+    font-size: 1.8rem;
+}
+.nav-link:hover{
+    color: #1808a7;
+    cursor: pointer;
+}
+
+.titulo-form{
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 3rem;
+    font-family: "Playfair Display", serif;
+    color: #1d1c1c;
+}
+.error{
+    background-color: #ff0000;
+    color: #ffffff;
+    padding: 1rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.success{
+    background-color: #00ff00;
+    color: #ffffff;
+    padding: 1rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+@media screen and (max-width: 768px){
+    .nav-principal{
+        flex-direction: column;
+    }
+    .contenido-nosotros{
+        grid-template-columns: 1fr;
+    }
+    .contenedor-blog{
+        grid-template-columns: 1fr;
+    }
+    .listado-categorias{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media screen and (max-width: 480px){
+    .listado-categorias{
+        grid-template-columns: 1fr;
+    }
+}
+

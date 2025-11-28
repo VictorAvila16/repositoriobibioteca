@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+
+{% block title %}NUESTRO BLOG{% endblock %}
+
+{% block contend %}
+
+     <main class="contenido-principal contenedor">
+        <h2 class="text-center">Nuestro Blog</h2>
+        
+        <section class="contenedor-blog">
+            <div class="blog">
+                <article class="entrada">
+                    <h2>Guia de colores</h2>
+
+                    <div class="imagen">
+                        <img src="static\img\OIP (3).webp" alt="">
+                    </div>
+
+                    <div class="entrada-meta">
+                        <p>Fecha: <span>26 de octubre del 2025</span></p>
+                        <p>Escrito por: <span>VICTOR</span></p>
+                    </div>
+
+                    <div class="entrada-blog">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odit corrupti eos saepe aliquam nulla quas. Quod temporibus iure beatae praesentium suscipit quas eligendi assumenda quidem sequi cumque, repellat itaque modi.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse accusantium possimus natus itaque dolorem et odit nostrum corrupti sequi minus non nesciunt velit consequatur fugiat, cupiditate perspiciatis iure similique numquam!</p>
+                    </div>
+                    <a href="{{url_for('entrada')}}" class="btn max-width">Leer</a>
+                </article>
+
+                <article class="entrada">
+                    <h2>Guia de colores</h2>
+
+                    <div class="imagen">
+                        <img src="{{url_for('entrada')}}" alt="">
+                    </div>
+
+                    <div class="entrada-meta">
+                        <p>Fecha: <span>27 de octubre del 2025</span></p>
+                        <p>Escrito por: <span>LUIS</span></p>
+                    </div>
+
+                    <div class="entrada-blog">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odit corrupti eos saepe aliquam nulla quas. Quod temporibus iure beatae praesentium suscipit quas eligendi assumenda quidem sequi cumque, repellat itaque modi.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse accusantium possimus natus itaque dolorem et odit nostrum corrupti sequi minus non nesciunt velit consequatur fugiat, cupiditate perspiciatis iure similique numquam!</p>
+                    </div>
+                    <a href="{{url_for('entrada')}}" class="btn max-width">Leer</a>
+                </article>
+
+
+                 <article class="entrada">
+                    <h2>Guia de colores</h2>
+
+                    <div class="imagen">
+                        <img src="static\img\OIP (4).webp" alt="">
+                    </div>
+
+                    <div class="entrada-meta">
+                        <p>Fecha: <span>28 de octubre del 2025</span></p>
+                        <p>Escrito por: <span>ULISES</span></p>
+                    </div>
+
+                    <div class="entrada-blog">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odit corrupti eos saepe aliquam nulla quas. Quod temporibus iure beatae praesentium suscipit quas eligendi assumenda quidem sequi cumque, repellat itaque modi.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse accusantium possimus natus itaque dolorem et odit nostrum corrupti sequi minus non nesciunt velit consequatur fugiat, cupiditate perspiciatis iure similique numquam!</p>
+                    </div>
+                    <a href="{{url_for('entrada')}}" class="btn max-width">Leer</a>
+                </article>
+            </div>
+
+            <aside>
+                <h3>Otras entradas del Blog</h3>
+                <ul>
+                    <li>
+                        <a href="{{url_for('entrada')}}">Gia de colores</a>
+                    </li>
+                    <li>
+                        <a href="{{url_for('entrada')}}">Nuevos Modelos</a>
+                    </li>
+                    <li>
+                        <a href="{{url_for('entrada')}}">Guia para diseno</a>
+                    </li>
+                    <li>
+                        <a href="{{url_for('entrada')}}" >Guia para diseno de colores</a>
+                    </li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+{% endblock %}

@@ -6,17 +6,15 @@
 
 <div class="barra-serch">
         <div class="contenedor barra-serch-grid">
-            <div class="texto-barra">
-                <h2>Encuentra el libro que buscas</h2>
-            </div>
-            <div class="formulario-buscar">
-                <form action="#" class="form-buscar">
-                    <input type="text" placeholder="Buscar libro...">
-                    <input type="submit" value="Buscar" class="btn">
-                </form>
-            </div>
+                <div class="search-container">
+                    <input type="text" placeholder="Buscar un libro..." class="search-bar">
+                    <button class="search-btn">🔍</button>
+                </div>
         </div>
-    </div>
+</div>
+<h2 class="sub-1">BUSCA CUALQUIER EDICION AQUI</h2>
+
+
 <section class="cotenedor-info-principal">
     <div class="cntttt">
         <h2 class="titulo-seccion">Informacion Acerca de libros</h2>
@@ -56,7 +54,11 @@
             </div>
         </div>
     </section>
-
+<div class="hero">
+    <div class="contenido-hero">
+        <p>Tu libreria en linea</p>
+        <a href="{{ url_for('tienda') }}" class="boton-hero">Visita Nuestra Tienda</a>
+    </div>
 
 
 {% endblock %}

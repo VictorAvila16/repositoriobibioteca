@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}CONTACTANOS{% endblock %}
+
+{% block contend %}
+        <main class="contenido-principal contenedor">
+        <h2 class="text-center">Contacto</h2>
+        <form class="formulario">
+            <fieldset>
+                <legend>Tus datos</legend>
+                <div class="campo">
+                    <Label for="nombre">Nombre</Label>
+                    <input class="input" type="text" id="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="campo">
+                    <Label for="asunto">Asunto:</Label>
+                    <input type="text" id="asunto" placeholder="Tu asunto">
+                </div>
+                <div class="campo">
+                    <Label for="email">Email:</Label>
+                    <input type="email" id="email" placeholder="Tu correo ">
+                </div>
+                <div class="campo">
+                    <Label for="telefono">Telefono:</Label>
+                    <input type="tel" id="telefono" placeholder="Tu telefono">
+                </div>
+                <div class="campo">
+                    <Label for="mensaje">Mensaje:</Label>
+                    <textarea name="mensaje" id="mensaje" rows="10" cols="20"></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Pais</legend>
+                <div class="campo">
+                    <label for="pais">Pais</label>
+                    <select name="" id="pais">
+                        <option value=""disabled>--Seleccione--</option>
+                        <option value="" >Mexico</option>
+                        <option value="">Peru</option>
+                        <option value="">Colombia</option>
+                        <option value="">Agentina</option>
+                        <option value="">Ecuador</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>tipos</legend>
+                <div class="campo">
+                    <label for="pais">Marca</label>
+                    <select name="" id="pais">
+                        <option value=""disabled>--Seleccione--</option>
+                        <option value="" >LIGEROS</option>
+                        <option value="">MEDIOS</option>
+                        <option value="">PESADOS</option>
+                        <option value="">CAZACARROS</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Informacion extra</legend>
+                <div class="campo">
+                    <label for="cliente">Cliente:</label>
+                    <input type="radio" name="tipo" id="cliente">
+                </div>
+                <div class="campo">
+                    <label for="Proveedor">Proveedor:</label>
+                    <input type="radio" name="tipo" id="Proveedor">
+                </div>
+                <div class="campo">
+                    <label for="categoria">Categoria de Interes</label>
+                    <input list="categorias" name="categorias">
+                    <datalist id="categorias">
+                        <option value="4 cilindros">
+                        <option value="12 cilindros">
+                        <option value="8 cilindros">
+                        <option value="6 cilindros">
+                    </datalist>
+                </div>
+            </fieldset>
+            <input class="btn" type="submit" value="Enviar">
+        </form>
+    
+    </main>
+{% endblock %}

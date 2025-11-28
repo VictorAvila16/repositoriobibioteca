@@ -1,8 +1,11 @@
 <html>      
     <head>
     <title>{% block title %}{% endblock %}</title>
-    <link rel="stylesheet" href="/static/css/normalice.css">
+    <link rel="stylesheet" href="static/css/normalice.css">
     <link rel="stylesheet" href="static/css/estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
     <body>
     
         <header>
@@ -12,13 +15,13 @@
         <div class="contenedor-navegacion">
             <nav class="nav-principal contenedor">
                 <a href="{{url_for('index')}}">Inicio</a>
-                <a href="">Tienda</a>
-                <a href="">Nosotros</a>
-                <a href="">Bolg</a>
-                <a href="">Galeria</a>
-                <a href="">Contacto</a>
-                <a href="">Iniciar Sesion</a>
-                <a href="">Crear Cuenta</a>
+                <a href="{{url_for('tienda')}}">Tienda</a>
+                <a href="{{url_for('nosotros')}}">Nosotros</a>
+                <a href="{{url_for('blog')}}">Bolg</a>
+                <a href="{{url_for('galeria')}}">Galeria</a>
+                <a href="{{url_for('contacto')}}">Contacto</a>
+                <a href="{{url_for('register')}}">Iniciar Sesion</a>
+                <a href="{{url_for('login')}}">Crear Cuenta</a>
             </nav>
         </div>
 

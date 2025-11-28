@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}REGISTRATE{% endblock %}
+
+{% block contend %}
+    <nav class="inicio-sesion contenedor">
+        <div>
+            <h2 class="titulo-form">Iniciar Sesion</h2>
+            <form class="formulario">
+                <div class="campo">
+                    <Label for="email">Email:</Label>
+                    <input type="email" id="email" placeholder="Tu correo ">
+                </div>
+                <div class="campo">
+                    <Label for="password">Contraseña:</Label>
+                    <input type="password" id="password" placeholder="Tu contraseña">
+                </div>
+                <input type="submit" value="Iniciar Sesion" class="boton boton-verde">
+        </div>
+    </nav>  
+{% endblock %}
